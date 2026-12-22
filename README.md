@@ -5,7 +5,7 @@
 ### Student
 - Zhumatayev Diyar
 - SE-2517 
-- https://github.com/SaveXanthous/SaveXanthous/AP-A1
+- https://github.com/SaveXanthous/AP-A1
 
 ### Run & test
 ```bash
