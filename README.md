@@ -1,6 +1,4 @@
-# Assignment 1. Library loans in Go
-
-## Student notes
+# Assignment 1.
 
 ### Student
 - Zhumatayev Diyar
